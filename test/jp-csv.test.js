@@ -34,7 +34,7 @@ test('serializeCsv: quotes only when needed, CRLF by default', () => {
 });
 
 test('CSV round-trip: serialize then parse returns the same rows', () => {
-  const rows = [['名前', '住所'], ['田中太郎', '那覇市国場 700-5'], ['a,b', '改行\nあり']];
+  const rows = [['名前', '住所'], ['田中太郎', '那覇市安里 123-4'], ['a,b', '改行\nあり']];
   assert.deepEqual(parseCsv(serializeCsv(rows)), rows);
 });
 
